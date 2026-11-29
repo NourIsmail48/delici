@@ -1,0 +1,1303 @@
+nav.navbar{
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 40;
+    width: 100%;
+    background-color: transparent;
+    transition-duration: 0.5s;
+}
+nav.navbar.top{
+    transform: translateY(-100%);
+}
+nav.navbar.scrolled{
+    background-color: #202020;
+}
+nav.navbar .logo img{
+    max-width: 150px;
+}
+nav.navbar .navbar-nav{
+    display: flex;
+    flex-direction: row;
+}
+nav.navbar .navbar-nav .nav-item a{
+    color: #fff;
+    transition-duration: 0.5s;
+    position: relative;
+}
+nav.navbar .navbar-nav .nav-item a::after{
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 0px;
+    transform: translate(-50%, -50%);
+    width: 0%;
+    height: 4px;
+    border: 1px solid var(--main-color);
+    border-left: 0px;
+    border-right: 0px;
+    transition-duration: 0.5s;
+}
+nav.navbar .navbar-nav .nav-item.active a,
+nav.navbar .navbar-nav .nav-item a:hover{
+    color: var(--main-color);
+}
+nav.navbar .navbar-nav .nav-item.active a::after,
+nav.navbar .navbar-nav .nav-item a:hover::after{
+    width: 100%;
+}
+nav.navbar .navbar-toggler{
+    width: 35px;
+    height: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    cursor: pointer;
+    padding: 0;
+    border: 0;
+}
+nav.navbar .navbar-toggler span{
+    width: 100%;
+    height: 2px;
+    border-radius: 10px;
+    background-color: #fff;
+    animation-name: resize;
+    animation-duration: 0.4s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-direction: alternate;
+}
+nav.navbar .navbar-toggler span:nth-of-type(2){
+    animation-delay: 0.4s;
+}
+nav.navbar .navbar-toggler span:nth-of-type(3){
+    animation-delay: 0.2s;
+}
+#SC-Carousel .sc-carousel-inner{
+    position: relative;
+    overflow: hidden;
+}
+#SC-Carousel .sc-carousel-inner .sc-carousel-item{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1;
+    transform: scale(1.3);
+    transition-duration: 0.5s;
+    opacity: 0;
+}
+#SC-Carousel .sc-carousel-inner .sc-carousel-item.active{
+    z-index: 2;
+    transform: scale(1);
+    opacity: 1;
+}
+#SC-Carousel .sc-carousel-inner .sc-carousel-item:nth-of-type(1){
+    background-image: url(../images/slider-1.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#SC-Carousel .sc-carousel-inner .sc-carousel-item:nth-of-type(2){
+    background-image: url(../images/slider-2.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#SC-Carousel .sc-carousel-inner .sc-carousel-item:nth-of-type(3){
+    background-image: url(../images/slider-3.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#SC-Carousel .sc-carousel-inner .sc-carousel-item .container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+#SC-Carousel .sc-carousel-inner .sc-carousel-item .container .title{
+    transform: translateY(60px);
+    opacity: 0;
+    transition-duration: 1s;
+    transition-delay: 0.5s;
+}
+#SC-Carousel .sc-carousel-inner .sc-carousel-item.active .container .title{
+    transform: translateY(0px);
+    opacity: 1;
+}
+#SC-Carousel .sc-carousel-inner .sc-carousel-item .container .title h6{
+    color: var(--main-color);
+    letter-spacing: 2px;
+}
+#SC-Carousel .sc-carousel-inner .sc-carousel-item .container .title img{
+    max-width: 100px;
+}
+#SC-Carousel .sc-carousel-inner .sc-carousel-item .container .content h2{
+    transform: translateY(60px);
+    opacity: 0;
+    transition-duration: 1s;
+    transition-delay: .8s;
+}
+#SC-Carousel .sc-carousel-inner .sc-carousel-item.active .container .content h2{
+    transform: translateY(0px);
+    opacity: 1;
+}
+#SC-Carousel .sc-carousel-inner .sc-carousel-item .container .content p{
+    font-size: 20px;
+    transform: translateY(60px);
+    opacity: 0;
+    transition-duration: 1s;
+    transition-delay: 1.1s;
+}
+#SC-Carousel .sc-carousel-inner .sc-carousel-item.active .container .content p{
+    transform: translateY(0px);
+    opacity: 1;
+}
+#SC-Carousel .sc-carousel-inner .sc-carousel-item .container .content button{
+    transform: translateY(60px);
+    opacity: 0;
+}
+#SC-Carousel .sc-carousel-inner .sc-carousel-item.active .container .content button{
+    transform: translateY(0px);
+    opacity: 1;
+    transition-duration: 1s;
+    transition-delay: 1.4s;
+}
+#SC-Carousel>button{
+    position: absolute;
+    top: 50%;
+    bottom: initial;
+    transform: translateY(-50%) rotate(45deg);
+    width: 45px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 5;
+    background-color: transparent;
+    border: 1px solid var(--main-color);
+    border-radius: 0px;
+    color: var(--main-color);
+}
+#SC-Carousel>button i{
+    transform: rotate(-45deg);
+}
+#SC-Carousel>button.prev{
+    left: 40px;
+    right: initial;
+}
+#SC-Carousel>button.next{
+    right: 40px;
+}
+#SC-Carousel>ul{
+    z-index: 5;
+    position: absolute;
+    right: 40px;
+    bottom: 40px;
+    display: flex;
+    flex-direction: row;
+    margin: 0;
+}
+#SC-Carousel>ul li{
+    width: 10px;
+    height: 10px;
+    background-color: #fff;
+    border-radius: 50%;
+    cursor: pointer;
+    position: relative;
+    transition-duration: 0.2s;
+    overflow: hidden;
+}
+#SC-Carousel>ul li::after{
+    content: "";
+    display: block;
+    width: 100%;
+    height: 100%;
+    background-color: #fff;
+    position: absolute;
+    top: 0;
+    left: -100%;
+    transition-duration: 6s;
+}
+#SC-Carousel>ul li.active{
+    width: 70px;
+    border-radius: 5px;
+    background-color: var(--main-color);
+}
+#SC-Carousel>ul li.active::after{
+    left: 0;
+}
+#SC-Carousel>.book-table{
+    width: 100px;
+    height: 100px;
+    background-color: var(--main-color);
+    position: absolute;
+    left: 50px;
+    bottom: 50px;
+    z-index: 5;
+    cursor: pointer;
+}
+#SC-Carousel>.book-table::before{
+    content: "";
+    display: block;
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    border: 1px solid var(--main-color);
+    animation-name: rotate;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    position: absolute;
+}
+#SC-Carousel>.book-table img{
+    max-width: 40px;
+    margin: 8px 0px 10px 0px;
+}
+#SC-Carousel>.book-table p{
+    font-size: 12px;
+}
+#About{
+    background-color: #0E0D0C;
+    background-image: url(../images/bg.png);
+    background-position: center;
+    background-repeat: repeat;
+    position: relative;
+    padding: 100px 0;
+}
+#About .bg img{
+    position: absolute;
+    animation-name: updown;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-direction: alternate;
+    overflow: hidden;
+}
+#About .bg img:nth-of-type(1){
+    top: 0;
+    right: 0;
+}
+#About .bg img:nth-of-type(2){
+    bottom: 0;
+    left: 0;
+}
+#About .container{
+    position: relative;
+    z-index: 20;
+}
+#About .container .head h6{
+    color: var(--main-color);
+    letter-spacing: 2px;
+
+}
+#About .container .head img{
+    max-width: 100px;
+    margin-bottom: 20px;
+}
+#About .container .content{
+    width: 35%;
+    margin-bottom: 56px;
+}
+#About .container .body .box:nth-of-type(1),
+#About .container .body .box:nth-of-type(3){
+    transform: translateY(-100px);
+}
+#About .container .body .box .item .images{
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#About .container .body .box .item .images::after{
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -100%;
+    z-index: 25;
+    width: 110px;
+    height: 200%;
+    transform: rotate(30deg);
+    background: linear-gradient(to right, transparent, rgba(255, 255, 255, .5));
+}
+#About .container .body .box .item .images:hover::after{
+    left: 150%;
+    transition-duration: 1s;
+}
+#About .container .body .box .item .images img:nth-of-type(1){
+    max-width: 150px;
+    transition-duration: 0.5s;
+}
+#About .container .body .box .item .images:hover img:nth-of-type(1){
+    transform: rotateY(180deg);
+}
+#About .container .body .box .item .images img:nth-of-type(2){
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+#About .container .body .box .item .text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#About .container .body .box .item .text h3{
+    letter-spacing: 1px;
+    font-size: 30px;
+}
+#About .container .body .box .item .text p{
+    letter-spacing: 1px;
+    font-weight: 400;
+    cursor: pointer;
+    color: var(--main-color);
+    position: relative;
+}
+#About .container .body .box .item .text p::after{
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -6px;
+    transform: translate(-50%, -50%);
+    width: 0%;
+    height: 4px;
+    border: 1px solid var(--main-color);
+    border-left: 0px;
+    border-right: 0px;
+    transition-duration: 0.5s;
+}
+#About .container .body .box .item .text p:hover:after{
+    width: 100%;
+}
+#Story{
+    background-color: #171819;
+    padding: 100px 0;
+}
+#Story .container .part1 .item .head h6{
+    letter-spacing: 2px;
+    color: var(--main-color);
+}
+#Story .container .part1 .item .head img{
+    max-width: 100px;
+    margin-bottom: 20px;
+}
+#Story .container .part1 .item .body p:nth-of-type(1){
+    width: 80%;
+    margin-inline: auto;
+}
+#Story .container .part1 .item .body a{
+    font-size: 25px;
+    text-decoration: none;
+    color: var(--main-color);
+    position: relative;
+}
+#Story .container .part1 .item .body a::after{
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -6px;
+    transform: translate(-50%, -50%);
+    width: 0%;
+    height: 4px;
+    border: 1px solid var(--main-color);
+    border-left: 0px;
+    border-right: 0px;
+    transition-duration: 0.5s;
+}
+#Story .container .part1 .item .body a:hover:after{
+    width: 100%;
+}
+#Story .container .part2 .item{
+    margin: auto;
+    width: fit-content;
+    position: relative;
+}
+#Story .container .part2 .item .fr-img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#Story .container .part2 .item .fr-img img{
+    max-width: 500px;
+}
+#Story .container .part2 .item .sc-img{
+    position: absolute;
+    top: -60px;
+    right: -50px;
+}
+#Story .container .part2 .item .sc-img img:nth-of-type(1){
+    animation-name: rotate;
+    animation-duration: 15s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+#Story .container .part2 .item .sc-img img:nth-of-type(2){
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+#Story .container .part2 .item .th-img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    width: 250px;
+    bottom: -60px;
+    left: -50px;
+}
+#Story .container .part2 .item .th-img img:nth-of-type(1){
+    max-width: 110px;
+}
+#Story .container .part2 .item .th-img img:nth-of-type(2){
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    max-width: 250px;
+}
+#Dish{
+    background-color: #0E0D0C;
+    background-image: url(../images/bg.png);
+    background-repeat: repeat;
+    background-position: center;
+}
+#Dish .part1{
+    background-image: url(../images/special-dish.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 600px;
+}
+#Dish .part2 .item{
+    width: 62%;
+    margin: 0 60px;
+}
+#Dish .part2 .item .icon{
+    animation-name: updown;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-direction: alternate;
+}
+#Dish .part2 .item .content .head h6{
+    letter-spacing: 2px;
+    color: var(--main-color);
+}
+#Dish .part2 .item .content .head img{
+    max-width: 100px;
+    margin-bottom: 20px;
+}
+#Dish .part2 .item .content .body p{
+    font-weight: 400;
+    line-height: 30px;
+}
+#Dish .part2 .item .content .body .price h5{
+    color: #9C9C9C;
+    text-decoration: line-through;
+}
+#Dish .part2 .item .content .body .price h3{
+    color: var(--main-color);
+}
+#Menu{
+    position: relative;
+    background-color: #171819;
+    padding: 100px 0;
+}
+#Menu .images img{
+    position: absolute;
+    animation-name: updown;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-direction: alternate;
+}
+#Menu .images img:nth-of-type(1){
+    top: 0;
+    left: 0;
+}
+#Menu .images img:nth-of-type(2){
+    bottom: 0;
+    right: 0;
+    z-index: 5;
+}
+#Menu .container{
+    position: relative;
+    z-index: 20;
+}
+#Menu .container .head h6{
+    letter-spacing: 2px;
+    color: var(--main-color);
+}
+#Menu .container .head img{
+    max-width: 100px;
+    margin-bottom: 20px;
+}
+#Menu .container .content .menu-category{
+    border: 1px solid #9C9C9C;
+    border-left: 0;
+    border-right: 0;
+    overflow: auto;
+    scrollbar-width: none;
+}
+#Menu .container .content .menu-category ul{
+    min-width: 100%;
+    width: max-content;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#Menu .container .content .menu-category ul li.category{
+    cursor: pointer;
+    transition-duration: 0.2s;
+    font-size: 20px;
+    position: relative;
+}
+#Menu .container .content .menu-category ul li.category.active{
+    color: var(--main-color);
+}
+#Menu .container .content .menu-category ul li.category::after{
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -6px;
+    transform: translate(-50%, -50%);
+    width: 0%;
+    height: 4px;
+    border: 1px solid var(--main-color);
+    border-left: 0px;
+    border-right: 0px;
+    transition-duration: 0.5s;
+}
+#Menu .container .content .menu-category ul li.category:hover:after,
+#Menu .container .content .menu-category ul li.category.active::after{
+    width: 100%;
+}
+#Menu .container .content .menu-category ul li.square span{
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    margin: auto;
+    border: 2px solid var(--main-color);
+    animation-name: rotate;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+#Menu .container .content .menu-search{
+    max-width: 350px;
+    position: relative;
+    background-color: #171819;
+    border: 1px solid var(--main-color);
+    overflow: hidden;
+    border-radius: 100px;
+}
+#Menu .container .content .menu-search label{
+    color: var(--main-color);
+}
+#Menu .container .content .menu-search label i{
+    cursor: pointer;
+}
+#Menu .container .content .menu-search .form-control{
+    box-shadow: none;
+    border: none;
+    background-color: transparent;
+}
+#Menu .container .content .menu-search .form-control,
+#Menu .container .content .menu-search .form-control::placeholder{
+    color: #9C9C9C;
+}
+#Menu .container .content .menu-search i.cancel{
+    color: var(--main-color);
+    position: absolute;
+    top: 50%;
+    right: 15px;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-size: 14px;
+}
+#Menu .container .content .menu-content .menu-meals{
+    display: none;
+}
+#Menu .container .content .menu-content .menu-meals.active{
+    display: block;
+}
+#Menu .container .content .menu-content .menu-meals .part1 .item .meal,
+#Menu .container .content .menu-content .menu-meals .part2 .item .meal{
+    opacity: 0;
+    transform: translate(-40px, -30px);
+    transition-duration: 0.8s;
+}
+#Menu .container .content .menu-content .menu-meals.show .part1 .item .meal,
+#Menu .container .content .menu-content .menu-meals.show .part2 .item .meal{
+    opacity: 1;
+    transform: translate(0px);
+}
+#Menu .container .content .menu-content .menu-meals .part1 .item .meal .center,
+#Menu .container .content .menu-content .menu-meals .part2 .item .meal .center{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#Menu .container .content .menu-content .menu-meals .part1 .item .meal .image,
+#Menu .container .content .menu-content .menu-meals .part2 .item .meal .image{
+    width: 100px;
+    height: 100px;
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+}
+#Menu .container .content .menu-content .menu-meals .part1 .item .meal .image .meal-img,
+#Menu .container .content .menu-content .menu-meals .part2 .item .meal .image .meal-img{
+    width: 100%;
+    height: 100%;
+    transition-duration: 0.5s;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#Menu .container .content .menu-content .menu-meals .part1 .item .meal:hover .image .meal-img,
+#Menu .container .content .menu-content .menu-meals .part2 .item .meal:hover .image .meal-img{
+    transform: scale(1.2);
+}
+#Menu .container .content .menu-content .menu-meals .part1 .item .meal .image .layout,
+#Menu .container .content .menu-content .menu-meals .part2 .item .meal .image .layout{
+    font-size: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(227, 197, 144, 0.6);
+    opacity: 0;
+}
+#Menu .container .content .menu-content .menu-meals .part1 .item .meal:hover .image .layout,
+#Menu .container .content .menu-content .menu-meals .part2 .item .meal:hover .image .layout{
+    opacity: 1;
+    transition-duration: 0.5s;
+}
+#Menu .container .content .menu-content .menu-meals .part1 .item .meal .image .layout i,
+#Menu .container .content .menu-content .menu-meals .part2 .item .meal .image .layout i{
+    transform: rotate(0deg) scale(0);
+    cursor: pointer;
+}
+#Menu .container .content .menu-content .menu-meals .part1 .item .meal:hover .image .layout i,
+#Menu .container .content .menu-content .menu-meals .part2 .item .meal:hover .image .layout i{
+    transform: rotate(180deg) scale(1);
+    transition-duration: 0.5s;
+}
+#Menu .container .content .menu-content .menu-meals .part1 .item .meal .description .name,
+#Menu .container .content .menu-content .menu-meals .part2 .item .meal .description .name,
+#Menu .container .content .menu-content .menu-meals .part1 .item .meal .description .price,
+#Menu .container .content .menu-content .menu-meals .part2 .item .meal .description .price{
+    white-space: nowrap;
+    color: var(--main-color);
+}
+#Menu .container .content .menu-content .menu-meals .part1 .item .meal .description .line,
+#Menu .container .content .menu-content .menu-meals .part2 .item .meal .description .line{
+    width: 100%;
+    height: 4px;
+    border: 1px solid #9C9C9C;
+    border-left: 0px;
+    border-right: 0px;
+}
+#Menu .container .content .menu-content .menu-meals .part1 .item .meal .description .price,
+#Menu .container .content .menu-content .menu-meals .part2 .item .meal .description .price{
+    color: var(--main-color);
+}
+#Menu .container .content .menu-content .menu-meals .part1 .item .meal .description p,
+#Menu .container .content .menu-content .menu-meals .part2 .item .meal .description p{
+    color: #9C9C9C;
+}
+#Menu .container .content .menu-content .menu-meals .v-line{
+    position: absolute;
+    top: 0px;
+    left: 50%;
+    transform: translate(-50%);
+    width: 1px;
+    height: 100%;
+    background-color: #9C9C9C;
+}
+#Menu .container .content .menu-content .menu-empty{
+    width: 280px;
+    margin: auto;
+}
+#Menu .container .content .menu-content .menu-empty img{
+    width: 140px;
+}
+#Menu .container .content .menu-content .menu-empty h3{
+    color: var(--main-color);
+}
+#Menu .container .content .menu-content .menu-empty p{
+    color: #9C9C9C;
+}
+#Chefs{
+    background-color: #0E0D0C;
+    background-image: url(../images/bg.png);
+    background-position: center;
+    background-repeat: repeat;
+    padding: 100px 0;
+}
+#Chefs .container .head h6{
+    color: var(--main-color);
+    letter-spacing: 2px;
+}
+#Chefs .container .head img{
+    max-width: 100px;
+    margin-bottom: 20px;
+}
+#Chefs .container .content .chef .item{
+    max-width: 350px;
+    margin: auto;
+}
+#Chefs .container .content .chef .item .img{
+    position: relative;
+    overflow: hidden;
+}
+#Chefs .container .content .chef .item .img img{
+    transition-duration: 0.8s;
+}
+#Chefs .container .content .chef .item:hover .img img{
+    transform: rotate(2deg) scale(1.06);
+    opacity: 0.6;
+}
+#Chefs .container .content .chef .item .img .layout{
+    position: absolute;
+    z-index: 10;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#Chefs .container .content .chef .item .img .layout::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #fff3;
+    transform: scale(0);
+    opacity: 0;
+    transition-duration: 0.5s;
+}
+#Chefs .container .content .chef .item:hover .img .layout::before{
+    transform: scale(1);
+    opacity: 1;
+}
+#Chefs .container .content .chef .item .img .layout ul{
+    position: relative;
+    z-index: 15;
+}
+#Chefs .container .content .chef .item .img .layout ul li{
+    transition-duration: 0.5s;
+    opacity: 0;
+}
+#Chefs .container .content .chef .item:hover .img .layout ul li{
+    opacity: 1;
+}
+#Chefs .container .content .chef .item .img .layout ul li a{
+    background-color: #000;
+    width: 35px;
+    height: 35px;
+    transition-duration: 0.5s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+}
+#Chefs .container .content .chef .item .img .layout ul li:nth-of-type(1) a{
+    color: #1877f2;
+}
+#Chefs .container .content .chef .item .img .layout ul li:nth-of-type(1) a:hover{
+    background-color: #1877f2;
+    color: #fff;
+}
+#Chefs .container .content .chef .item .img .layout ul li:nth-of-type(2) a{
+    color: #fff;
+}
+#Chefs .container .content .chef .item .img .layout ul li:nth-of-type(2) a:hover{
+    background-color: #fff;
+    color: #000;
+}
+#Chefs .container .content .chef .item .img .layout ul li:nth-of-type(3) a{
+    color: #dd3e5c;
+}
+#Chefs .container .content .chef .item .img .layout ul li:nth-of-type(3) a:hover{
+    background-color: #dd3e5c;
+    color: #fff;
+}
+#Chefs .container .content .chef .item .img .layout ul li:nth-of-type(4) a{
+    color: #1877f2;
+}
+#Chefs .container .content .chef .item .img .layout ul li:nth-of-type(4) a:hover{
+    background-color: #1877f2;
+    color: #fff;
+}
+#Chefs .container .content .chef .item .info h2{
+    margin-bottom: 5px;
+}
+#Chefs .container .content .chef .item .info .work-title{
+    color: var(--main-color);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    margin-bottom: 5px;
+}
+#Chefs .container .content .chef .item .info .description{
+    color: #9C9C9C;
+    font-size: 14px;
+}
+#Contact{
+    background-image: url(../images/contact-bg.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 80px 0px 60px 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#Contact .container .item{
+    background-color: #171819;
+    background-image: url(../images/bg.png);
+    background-position: center;
+    background-repeat: repeat;
+    padding-inline: 40px;
+    max-width: 500px;
+    margin: auto;
+    position: relative;
+    overflow: hidden;
+}
+#Contact .container .item img.side{
+    position: absolute;
+    top: 0;
+    width: 15px;
+}
+#Contact .container .item img.side:nth-of-type(1){
+    left: 0;
+}
+#Contact .container .item img.side:nth-of-type(2){
+    right: 0;
+}
+#Contact .container .item .content .info p{
+    color: #9C9C9C;
+}
+#Contact .container .item .content .separator{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#Contact .container .item .content .separator .square span{
+    display: inline-block;
+    margin: auto;
+    width: 10px;
+    height: 10px;
+    border: 2px solid var(--main-color);
+    animation-name: rotate;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+#Contact .container .item .content form{
+    position: relative;
+}
+#Contact .container .item .content form .reset{
+    position: absolute;
+    right: 0;
+    top: -35px;
+    cursor: pointer;
+    color: var(--main-color);
+}
+#Contact .container .item .content form .box:not(:last-child){
+    margin-bottom: 40px;
+    row-gap: 40px;
+}
+#Contact .container .item .content form .box .form-control{
+    padding: 8px 15px;
+    box-shadow: none;
+    background-color: transparent;
+    border-color: #9C9C9C;
+    resize: none;
+}
+#Contact .container .item .content form .box .form-control,
+#Contact .container .item .content form .box .form-control::placeholder{
+    color: #9C9C9C;
+}
+#Contact .container .item .content form .box .altert-msg{
+    font-size: 14px;
+}
+#Contact .container .footer p a{
+    color: var(--main-color);
+    text-decoration: none;
+    position: relative;
+}
+#Contact .container .footer p a::after{
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -6px;
+    transform: translate(-50%, -50%);
+    width: 0%;
+    height: 4px;
+    border: 1px solid var(--main-color);
+    border-left: 0px;
+    border-right: 0px;
+    transition-duration: 0.5s;
+}
+#Contact .container .footer p a:hover:after{
+    width: 100%;
+}
+.progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 90;
+    width: 100%;
+    height: 6px;
+    overflow: hidden;
+    background-color: transparent;
+}
+.progress .progress-bar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 50%;
+    height: 100%;
+    background: var(--main-color);
+}
+.popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(227, 197, 144, 0.6);
+    opacity: 0;
+    transition: 0.8s;
+    overflow: auto;
+    scrollbar-width: none;
+}
+.popup.show {
+    opacity: 1;
+}
+.popup.active {
+    display: block;
+}
+.popup[data-popup-name="BookTable"] .container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.popup[data-popup-name="BookTable"] .container .item{
+    max-width: 600px;
+    background-color: #171819;
+    margin: 30px auto;
+    padding: 40px;
+    position: relative;
+    border-radius: 8px;
+    color: #9C9C9C;
+    transition-duration: 0.8s;
+    transform: translateY(-150%);
+    opacity: 0;
+}
+.popup[data-popup-name="BookTable"].show .container .item {
+    transform: translateY(0%);
+    opacity: 1;
+}
+.popup[data-popup-name="BookTable"] .container .item .exit{
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 20px;
+    cursor: pointer;
+    color: var(--main-color);
+    font-weight: 400;
+}
+.popup[data-popup-name="BookTable"] .container .item .head{
+    color: var(--main-color);
+}
+.popup[data-popup-name="BookTable"] .container .item .head h6{
+    letter-spacing: 2px;
+}
+.popup[data-popup-name="BookTable"] .container .item .head img{
+    max-width: 100px;
+    margin-bottom: 20px;
+}
+.popup[data-popup-name="BookTable"] .container .item .body p{
+    line-height: 28px;
+}
+.popup[data-popup-name="BookTable"] .container .item .body p span,
+.popup[data-popup-name="BookTable"] .container .item .body p a{
+    color: var(--main-color);
+    text-decoration: none;
+}
+.popup[data-popup-name="BookTable"] .container .item .body p a{
+    position: relative;
+}
+.popup[data-popup-name="BookTable"] .container .item .body p a::after{
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -6px;
+    transform: translate(-50%, -50%);
+    width: 0%;
+    height: 4px;
+    border: 1px solid var(--main-color);
+    border-left: 0px;
+    border-right: 0px;
+    transition-duration: 0.5s;
+}
+.popup[data-popup-name="BookTable"] .container .item .body p a:hover:after{
+    width: 100%;
+}
+.popup[data-popup-name="BookTable"] .container .item .body form{
+    position: relative;
+}
+.popup[data-popup-name="BookTable"] .container .item .body form .reset{
+    position: absolute;
+    right: 0;
+    top: -35px;
+    cursor: pointer;
+    color: var(--main-color);
+}
+.popup[data-popup-name="BookTable"] .container .item .body form .box{
+    margin-bottom: 40px;
+    row-gap: 40px;
+}
+.popup[data-popup-name="BookTable"] .container .item .body form .box .form-control{
+    padding: 8px 15px;
+    box-shadow: none;
+    background-color: transparent;
+    border-color: #9C9C9C;
+    color: #9C9C9C;
+}
+.popup[data-popup-name="BookTable"] .container .item .body form .box .form-control::placeholder {
+    color: #9C9C9C;
+}
+.popup[data-popup-name="BookTable"] .container .item .body form .box p{
+    font-size: 12px;
+}
+.popup[data-popup-name="BookTable"] .container .item .body form .box textarea{
+    resize: none;
+}
+.popup[data-popup-name="navbar"]{
+    display: flex;
+    justify-content: start;
+    align-items: start;
+}
+.popup[data-popup-name="navbar"] .item{
+    background-color: #0E0D0C;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-image: url(../images/bg.png);
+    background-position: center;
+    background-repeat: repeat;
+    background-size: cover;
+    overflow-y: auto;
+    scrollbar-width: none;
+    width: 400px;
+    transition-duration: 0.8s;
+    transform: translateX(-100%);
+    opacity: 0;
+}
+.popup[data-popup-name="navbar"].show .item {
+    transform: translateX(0%);
+    opacity: 1;
+} 
+.popup[data-popup-name="navbar"] .item i.close{
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    color: var(--main-color);
+    cursor: pointer;
+}
+.popup[data-popup-name="navbar"] .item .head{
+    display: flex;
+    flex-direction: column;
+}
+.popup[data-popup-name="navbar"] .item .head img{
+    max-width: 150px;
+}
+.popup[data-popup-name="navbar"] .item .head img:nth-of-type(2){
+    border-radius: 50%;
+}
+.popup[data-popup-name="navbar"] .item .body{
+    flex-grow: 0;
+    overflow-y: initial;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.popup[data-popup-name="navbar"] .item .body ul{
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+    padding: 0;
+    margin-bottom: 0;
+}
+.popup[data-popup-name="navbar"] .item .body ul li{
+    border: 1px solid #9C9C9C;
+    border-left: 0;
+    border-right: 0;
+    padding: 10px 0;
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+.popup[data-popup-name="navbar"] .item .body ul li .square{
+    display: none;
+}
+.popup[data-popup-name="navbar"] .item .body ul li.active .square{
+    display: block;
+    width: 10px;
+    height: 10px;
+    border: 2px solid var(--main-color);
+    animation-name: rotate;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+.popup[data-popup-name="navbar"] .item .body ul li a{
+    padding: 0;
+    text-decoration: none;
+    color: #fff;
+    transition-duration: 0.5s;
+}
+.popup[data-popup-name="navbar"] .item .body ul li.active a,
+.popup[data-popup-name="navbar"] .item .body ul li:hover a{
+    color: var(--main-color);
+}
+.popup[data-popup-name="navbar"] .item .body ul li a::after{
+    display: none;
+}
+.popup[data-popup-name="navbar"] .item .body .info .vist-us p{
+    color: #9C9C9C;
+}
+.popup[data-popup-name="navbar"] .item .body .square{
+    display: block;
+    width: 10px;
+    height: 10px;
+    border: 2px solid var(--main-color);
+    animation-name: rotate;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+.popup[data-popup-name="navbar"] .item .body .booking p{
+    letter-spacing: 1px;
+}
+.popup[data-popup-name="navbar"] .item .body .booking a{
+    font-size: 30px;
+    color: var(--main-color);
+    text-decoration: none;
+    position: relative;
+}
+.popup[data-popup-name="navbar"] .item .body .booking a::after{
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -6px;
+    transform: translate(-50%, -50%);
+    width: 0%;
+    height: 4px;
+    border: 1px solid var(--main-color);
+    border-left: 0px;
+    border-right: 0px;
+    transition-duration: 0.5s;
+}
+.popup[data-popup-name="navbar"] .item .body .booking a:hover:after{
+    width: 100%;
+}
+.popup[data-popup-name="meal"].show .container .item{
+    transform: translateY(0);
+    opacity: 1;
+}
+.popup[data-popup-name="meal"] .container .item{
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 40px;
+    position: relative;
+    transform: translateY(-150%);
+    transition: 0.8s;
+    background-color: #171819;
+}
+.popup[data-popup-name="meal"] .container .item .exit{
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    color: var(--main-color);
+    font-size: 20px;
+}
+.popup[data-popup-name="meal"] .container .item .exit i{
+    cursor: pointer;
+    color: var(--main-color);
+}
+.popup[data-popup-name="meal"] .container .item .head h6{
+    letter-spacing: 2px;
+    color: var(--main-color);
+}
+.popup[data-popup-name="meal"] .container .item .head img{
+    max-width: 100px;
+    margin-bottom: 20px;
+}
+.popup[data-popup-name="meal"] .container .item .body .meal-carousel{
+    position: relative;
+}
+.popup[data-popup-name="meal"] .container .item .body .meal-carousel .meal-img{
+    max-height: 310px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.popup[data-popup-name="meal"] .container .item .body .meal-carousel .meal-price{
+    position: absolute;
+    top: 20px;
+    right: 0;
+    background-color: #171819;
+    color: var(--main-color);
+    border: 2px solid var(--main-color);
+    border-right: 0;
+}
+.popup[data-popup-name="meal"] .container .item .body .meal-carousel .prev,
+.popup[data-popup-name="meal"] .container .item .body .meal-carousel .next{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%) rotate(45deg);
+    z-index: 10;
+    width: 40px;
+    height: 40px;
+    border-radius: 5px;
+    background-color: #171819;
+    color: var(--main-color);
+    border: 2px solid var(--main-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.popup[data-popup-name="meal"] .container .item .body .meal-carousel .prev{
+    left: 20px;
+}
+.popup[data-popup-name="meal"] .container .item .body .meal-carousel .prev i,
+.popup[data-popup-name="meal"] .container .item .body .meal-carousel .next i{
+    transform: rotate(-45deg);
+}
+.popup[data-popup-name="meal"] .container .item .body .meal-carousel .next{
+    right: 20px;
+}
+.popup[data-popup-name="meal"] .container .item .body .meal-description{
+    color: #9C9C9C;
+}

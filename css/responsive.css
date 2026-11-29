@@ -1,0 +1,543 @@
+@media (max-width: 1300px) {
+    nav.navbar .logo img{
+        max-width: 120px;
+    }
+    nav.navbar .navbar-nav{
+        display: none;
+    }
+    #SC-Carousel .sc-carousel-inner .sc-carousel-item .container .title h6{
+        font-size: 14px;
+    }
+    #SC-Carousel .sc-carousel-inner .sc-carousel-item .container .content h2{
+        font-size: 30px;
+    }
+    #SC-Carousel .sc-carousel-inner .sc-carousel-item .container .content p{
+        font-size: 12px;
+    }
+    .mainbutton{
+        font-size: 12px;
+        padding: 10px 20px;
+        letter-spacing: 1px;
+    }
+    #SC-Carousel .sc-carousel-inner .sc-carousel-item .container .content button{
+        font-size: 12px;
+        padding: 10px 20px;
+        letter-spacing: 1px;
+    }
+    #SC-Carousel>button{
+        display: none;
+    }
+    #SC-Carousel>ul{
+        right: 30px;
+        bottom: 30px;
+    }
+    #SC-Carousel>.book-table{
+        width: 80px;
+        height: 80px;
+        left: 30px;
+        bottom: 30px;
+    }
+    #SC-Carousel>.book-table img{
+        max-width: 30px;
+        margin-bottom: 5px;
+    }
+    #SC-Carousel>.book-table p{
+        font-size: 10px;
+    }
+    #About .container .content{
+        width: 85%;
+        margin-bottom: 48px;
+    }
+    #About .container .body .box:nth-of-type(1),
+    #About .container .body .box:nth-of-type(3){
+        transform: translateY(0);
+    }
+    #About .container .body .box .item{
+        max-width: 280px;
+        margin: auto;
+    }
+    #About .container .body .box .item .text h3{
+        font-size: 25px;
+    }
+    #About .container .body .box .item .text p{
+        font-size: 14px;
+    }
+    #Story .container .part1 .item .body p:nth-of-type(1){
+        width: 85%;
+        font-size: 14px;
+    }
+    #Story .container .part1 .item .body a{
+        font-size: 22px;
+    }
+    #Story .container .part2 .item .fr-img img{
+        max-width: 250px;
+    }
+    #Story .container .part2 .item .sc-img{
+        top: -30px;
+        right: -15px;
+    }
+    #Story .container .part2 .item .sc-img img{
+        max-width: 90px;
+    }
+    #Story .container .part2 .item .th-img{
+        width: 150px;
+        bottom: -40px;
+        left: -15px;
+    }
+    #Story .container .part2 .item .th-img img:nth-of-type(1){
+        max-width: 65px;
+    }
+    #Story .container .part2 .item .th-img img:nth-of-type(2){
+        max-width: 150px;
+    }
+    #Dish .part1{
+        height: 300px;
+    }
+    #Dish .part2 .item{
+        width: 95%;
+        margin: auto;
+    }
+    #Dish .part2 .item .content .body p{
+        font-size: 14px;
+    }
+    #Menu .container .content .menu-search{
+        max-width: 280px;
+    }
+    #Menu .container .content .menu-content .menu-meals .part1 .item .meal .image,
+    #Menu .container .content .menu-content .menu-meals .part2 .item .meal .image{
+        width: 90px;
+        height: 90px;
+    }
+    #Menu .container .content .menu-content .menu-meals .part1 .item .meal .description .name,
+    #Menu .container .content .menu-content .menu-meals .part2 .item .meal .description .name,
+    #Menu .container .content .menu-content .menu-meals .part1 .item .meal .description .price,
+    #Menu .container .content .menu-content .menu-meals .part2 .item .meal .description .price{
+        font-size: 20px;
+    }
+    #Menu .container .content .menu-content .menu-meals .part1 .item .meal .description p,
+    #Menu .container .content .menu-content .menu-meals .part2 .item .meal .description p{
+        font-size: 15px;
+    }
+    #Menu .container .content .menu-content .menu-empty img{
+        width: 100px;
+    }
+    #Chefs .container .content .chef .item{
+        max-width: 280px;
+    }
+    #Contact .container .item{
+        max-width: 280px;
+    }
+    #Contact .container .item .content .info p{
+        font-size: 14px;
+    }
+    #Contact .container .item .content form .box .form-control,
+    #Contact .container .item .content form .box .form-control::placeholder{
+        font-size: 14px;
+    }
+    #Contact .container .footer p{
+        font-size: 14px;
+    }
+    .popup[data-popup-name="BookTable"] .container .item{
+        max-width: 300px;
+        margin: 20px auto;
+        padding: 30px 20px;
+    }
+    .popup[data-popup-name="BookTable"] .container .item .body form .box .form-control{
+        font-size: 14px;
+    }
+    .popup[data-popup-name="BookTable"] .container .item .body form .box .form-control::placeholder{
+        font-size: 14px;
+    }
+    .popup[data-popup-name="navbar"] .item{
+        width: 280px;
+    }
+    .popup[data-popup-name="navbar"] .item .head img{
+        max-width: 130px;
+    }
+    .popup[data-popup-name="navbar"] .item .body .info .vist-us p{
+        font-size: 15px;
+    }
+    .popup[data-popup-name="navbar"] .item .body .booking a{
+        font-size: 22px;
+    }
+    .popup[data-popup-name="meal"] .container .item{
+        max-width: 300px;
+        margin: 20px auto;
+        padding: 30px 20px;
+    }
+    .popup[data-popup-name="meal"] .container .item .body .meal-carousel .meal-img{
+        max-height: 165px;
+    }
+    .popup[data-popup-name="meal"] .container .item .body .meal-carousel .meal-price{
+        top: 10px;
+    }
+    .popup[data-popup-name="meal"] .container .item .body .meal-carousel .meal-price h5{
+        font-size: 16px;
+    }
+    .popup[data-popup-name="meal"] .container .item .body .meal-carousel .prev,
+    .popup[data-popup-name="meal"] .container .item .body .meal-carousel .next{
+        width: 30px;
+        height: 30px;
+        font-size: 13px;
+    }
+    .popup[data-popup-name="meal"] .container .item .body .meal-carousel .prev{
+        left: 15px;
+    }
+    .popup[data-popup-name="meal"] .container .item .body .meal-carousel .next{
+        right: 15px;
+    }
+}
+
+@media (min-width: 371px) and (max-width: 1300px) {
+    #SC-Carousel .sc-carousel-inner .sc-carousel-item .container .title h6{
+        font-size: 16px;
+    }
+    #SC-Carousel .sc-carousel-inner .sc-carousel-item .container .content h2{
+        font-size: 40px;
+    }
+    #SC-Carousel .sc-carousel-inner .sc-carousel-item .container .content p{
+        font-size: 14px;
+    }
+    .mainbutton{
+        font-size: 13px;
+    }
+    #SC-Carousel .sc-carousel-inner .sc-carousel-item .container .content button{
+        font-size: 13px;
+    }
+    #About .container .body .box .item{
+        max-width: 300px;
+    }
+    #Story .container .part2 .item .fr-img img{
+        max-width: 280px;
+    }
+    #Story .container .part2 .item .sc-img{
+        right: -30px;
+    }
+    #Story .container .part2 .item .sc-img img{
+        max-width: 100px;
+    }
+    #Story .container .part2 .item .th-img{
+        width: 170px;
+        left: -30px;
+    }
+    #Story .container .part2 .item .th-img img:nth-of-type(1){
+        max-width: 70px;
+    }
+    #Story .container .part2 .item .th-img img:nth-of-type(2){
+        max-width: 170px;
+    }
+    #Dish .part2 .item{
+        width: 90%;
+    }
+    #Menu .container .content .menu-content .menu-meals .part1 .item .meal .image,
+    #Menu .container .content .menu-content .menu-meals .part2 .item .meal .image{
+        width: 100px;
+        height: 100px;
+    }
+    #Chefs .container .content .chef .item{
+        max-width: 300px;
+    }
+    #Contact .container .item{
+        max-width: 350px;
+    }
+    #Contact .container .item .content .info p{
+        font-size: 15px;
+    }
+    .popup[data-popup-name="BookTable"] .container .item{
+        max-width: 350px;
+    }
+    .popup[data-popup-name="navbar"] .item{
+        width: 300px;
+    }
+    .popup[data-popup-name="meal"] .container .item{
+        max-width: 350px;
+    }
+    .popup[data-popup-name="meal"] .container .item .body .meal-carousel .meal-img{
+        max-height: 205px;
+    }
+    .popup[data-popup-name="meal"] .container .item .body .meal-carousel .meal-price{
+        top: 15px;
+    }
+}
+
+@media (min-width: 577px) and (max-width: 1300px) {
+    nav.navbar .logo img{
+        max-width: 130px;
+    }
+    #SC-Carousel .sc-carousel-inner .sc-carousel-item .container .content h2{
+        font-size: 50px;
+    }
+    #SC-Carousel .sc-carousel-inner .sc-carousel-item .container .content p{
+        font-size: 16px;
+    }
+    .mainbutton{
+        font-size: 14px;
+        letter-spacing: 2px;
+    }
+    #SC-Carousel .sc-carousel-inner .sc-carousel-item .container .content button{
+        font-size: 14px;
+        letter-spacing: 2px;
+    }
+    #Dish .part1{
+        height: 450px;
+    }
+    #Dish .part2 .item{
+        width: 70%;
+        margin: 0 45px;
+    }
+    #Menu .container .content .menu-search{
+        max-width: 320px;
+    }
+    #Menu .container .content .menu-content .menu-meals .part1 .item .meal .description p,
+    #Menu .container .content .menu-content .menu-meals .part2 .item .meal .description p{
+        font-size: 16px;
+    }
+    #Menu .container .content .menu-content .menu-empty img{
+        width: 120px;
+    }
+    #Contact .container .item{
+        max-width: 400px;
+    }
+    #Contact .container .item .content .info p{
+        font-size: 16px;
+    }
+    #Contact .container .item .content form .box .form-control,
+    #Contact .container .item .content form .box .form-control::placeholder{
+        font-size: 16px;
+    }
+    #Contact .container .footer p{
+        font-size: 16px;
+    }
+    .popup[data-popup-name="BookTable"] .container .item{
+        max-width: 450px;
+        margin: 30px auto;
+        padding: 30px;
+    }
+    .popup[data-popup-name="BookTable"] .container .item .body form .box .form-control{
+        font-size: 16px;
+    }
+    .popup[data-popup-name="BookTable"] .container .item .body form .box .form-control::placeholder{
+        font-size: 16px;
+    }
+    .popup[data-popup-name="navbar"] .item{
+        width: 400px;
+    }
+    .popup[data-popup-name="navbar"] .item .head img{
+        max-width: 150px;
+    }
+    .popup[data-popup-name="navbar"] .item .body .info .vist-us p{
+        font-size: 16px;
+    }
+    .popup[data-popup-name="navbar"] .item .body .booking a{
+        font-size: 30px;
+    }
+    .popup[data-popup-name="meal"] .container .item{
+        max-width: 450px;
+        margin: 30px auto;
+        padding: 30px;
+    }
+    .popup[data-popup-name="meal"] .container .item .body .meal-carousel .meal-img{
+        max-height: 245px;
+    }
+    .popup[data-popup-name="meal"] .container .item .body .meal-carousel .meal-price{
+        top: 20px;
+    }
+    .popup[data-popup-name="meal"] .container .item .body .meal-carousel .meal-price h5{
+        font-size: 20px;
+    }
+    .popup[data-popup-name="meal"] .container .item .body .meal-carousel .prev,
+    .popup[data-popup-name="meal"] .container .item .body .meal-carousel .next{
+        width: 40px;
+        height: 40px;
+        font-size: 16px;
+    }
+    .popup[data-popup-name="meal"] .container .item .body .meal-carousel .prev{
+        left: 20px;
+    }
+    .popup[data-popup-name="meal"] .container .item .body .meal-carousel .next{
+        right: 20px;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1300px) {
+    nav.navbar .logo img{
+        max-width: 140px;
+    }
+    #SC-Carousel .sc-carousel-inner .sc-carousel-item .container .content h2{
+        font-size: 70px;
+    }
+    #Story .container .part1 .item .body p:nth-of-type(1){
+        width: 90%;
+    }
+    #Dish .part1{
+        height: 550px;
+    }
+    #Dish .part2 .item{
+        width: 90%;
+        margin: auto;
+    }
+    #Menu .container .content .menu-search{
+        max-width: 350px;
+    }
+    #Chefs .container .content .chef .item .info h2{
+        font-size: 20px;
+    }
+    #Chefs .container .content .chef .item .info p{
+        font-size: 12px;
+    }
+    #Contact .container .item{
+        max-width: 450px;
+    }
+    .popup[data-popup-name="BookTable"] .container .item{
+        max-width: 600px;
+    }
+    .popup[data-popup-name="meal"] .container .item{
+        max-width: 600px;
+    }
+    .popup[data-popup-name="meal"] .container .item .body .meal-carousel .meal-img{
+        max-height: 310px;
+    }
+}
+
+@media (min-width: 992px) and (max-width: 1300px) {
+    nav.navbar .logo img{
+        max-width: 150px;
+    }
+    nav.navbar .navbar-nav{
+        display: flex;
+    }
+    #SC-Carousel>button{
+        display: inline;
+    }
+    #SC-Carousel>ul{
+        right: 40px;
+        bottom: 40px;
+    }
+    #SC-Carousel>.book-table{
+        left: 40px;
+        bottom: 40px;
+    }
+    #About .container .content{
+        width: 40%;
+    }
+    #About .container .body .box:nth-of-type(1),
+    #About .container .body .box:nth-of-type(3){
+        transform: translateY(-100px);
+    }
+    #About .container .body .box .item{
+        max-width: initial;
+    }
+    #Story .container .part1 .item .body p:nth-of-type(1){
+        width: 100%;
+    }
+    #Story .container .part2 .item .fr-img img{
+        max-width: 360px;
+    }
+    #Story .container .part2 .item .sc-img{
+        top: -40px;
+        right: -30px;
+    }
+    #Story .container .part2 .item .th-img{
+        width: 220px;
+        bottom: -40px;
+        left: -40px;
+    }
+    #Story .container .part2 .item .th-img img:nth-of-type(1){
+        max-width: 90px;
+    }
+    #Story .container .part2 .item .th-img img:nth-of-type(2){
+        max-width: 220px;
+    }
+    #Dish .part1{
+        height: 600px;
+    }
+    #Dish .part2 .item .content .body p{
+        font-size: 16px;
+    }
+    #Menu .container .content .menu-content .menu-meals .part1 .item .meal .image,
+    #Menu .container .content .menu-content .menu-meals .part2 .item .meal .image{
+        width: 80px;
+        height: 80px;
+    }
+    #Menu .container .content .menu-content .menu-empty img{
+        width: 140px;
+    }
+    #Chefs .container .content .chef .item .info h2{
+        font-size: 25px;
+    }
+    #Chefs .container .content .chef .item .info .description{
+        font-size: 14px;
+    }
+    #Contact .container .item{
+        max-width: 500px;
+    }
+}
+
+@media (min-width: 1181px) and (max-width: 1300px) {
+    #SC-Carousel .sc-carousel-inner .sc-carousel-item .container .content p{
+        font-size: 20px;
+    }
+    #SC-Carousel>.book-table{
+        width: 100px;
+        height: 100px;
+        left: 50px;
+        bottom: 50px;
+    }
+    #SC-Carousel>.book-table img{
+        max-width: 40px;
+        margin: 8px 0px 10px 0px;
+    }
+    #SC-Carousel>.book-table p{
+        font-size: 12px;
+    }
+    #About .container .content{
+        width: 35%;
+        margin-bottom: 56px;
+    }
+    #About .container .body .box .item .text h3{
+        font-size: 30px;
+    }
+    #About .container .body .box .item .text p{
+        font-size: 16px;
+    }
+    #Story .container .part1 .item .body p:nth-of-type(1){
+        width: 80%;
+        font-size: 16px;
+    }
+    #Story .container .part1 .item .body a{
+        font-size: 25px;
+    }
+    #Story .container .part2 .item .fr-img img{
+        max-width: 500px;
+    }
+    #Story .container .part2 .item .sc-img{
+        top: -60px;
+        right: -50px;
+    }
+    #Story .container .part2 .item .th-img{
+        width: 250px;
+        bottom: -60px;
+        left: -50px;
+    }
+    #Story .container .part2 .item .th-img img:nth-of-type(1){
+        max-width: 110px;
+    }
+    #Story .container .part2 .item .th-img img:nth-of-type(2){
+        max-width: 250px;
+    }
+    #Dish .part2 .item{
+        width: 77%;
+        margin: 0 40px;
+    }
+    #Menu .container .content .menu-content .menu-meals .part1 .item .meal .image,
+    #Menu .container .content .menu-content .menu-meals .part2 .item .meal .image{
+        width: 100px;
+        height: 100px;
+    }
+    #Chefs .container .content .chef .item{
+        max-width: 350px;
+    }
+    #Chefs .container .content .chef .item .info .work-title{
+        font-size: 13px;
+    }
+}

@@ -1,0 +1,59 @@
+:root {
+    --main-color: rgb(227, 197, 144);
+}
+body{
+    font-family: "DM Sans", sans-serif;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6{
+    font-family: "Forum", serif;
+}
+.mainbutton{
+    background-color: transparent;
+    transition-duration: 1s;
+    border: 2px solid var(--main-color);
+    padding: 12px 38px;
+    letter-spacing: 2px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 5px;
+}
+.mainbutton:hover{
+    border: 2px solid var(--main-color);
+}
+.mainbutton span{
+    position: relative;
+    z-index: 3;
+    color: var(--main-color);
+    transition-duration: 1s;
+}
+.mainbutton:hover span{
+    color: black;
+}
+.mainbutton::after,
+.mainbutton::before{
+    content: "";
+    display: block;
+    width: 100%;
+    height: 100%;
+    background-color: var(--main-color);
+    position: absolute;
+    left: 0;
+    transition-duration: 1s;
+}
+.mainbutton::after{
+    top: 100%;
+}
+.mainbutton:hover:after{
+    top: 0%;
+}
+.mainbutton::before{
+    bottom: 100%;
+}
+.mainbutton:hover:before{
+    bottom: 0%;
+}
